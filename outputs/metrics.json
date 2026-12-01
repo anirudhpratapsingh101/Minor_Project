@@ -1,0 +1,27 @@
+{
+  "metrics": {
+    "mse": 0.00010749019926774739,
+    "psnr_db": 39.68631132008609,
+    "ssim": 0.9890541183285714
+  },
+  "compression": {
+    "num_parameters": 50049,
+    "original_bytes": 262144,
+    "compressed_bytes_fp32": 200196,
+    "compressed_bytes_fp16": 100098,
+    "compression_ratio_fp32": 1.3094367519830565,
+    "compression_ratio_fp16": 2.618873503966113
+  },
+  "findings": [
+    {
+      "kind": "hyperintense region",
+      "area_frac": 0.0906,
+      "centroid": [
+        100.1,
+        127.4
+      ],
+      "location": "mid left",
+      "mean_intensity": 0.989
+    }
+  ]
+}

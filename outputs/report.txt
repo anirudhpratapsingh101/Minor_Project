@@ -1,0 +1,22 @@
+PRELIMINARY RADIOLOGY-STYLE REPORT (AUTOMATED)
+==============================================
+Date:   2026-09-28 11:52
+Source: built-in Shepp-Logan phantom
+
+TECHNIQUE
+---------
+Single MRI slice compressed via implicit neural representation (SIREN) and reconstructed from the learned network weights.
+Reconstruction quality: PSNR 39.69 dB, SSIM 0.9891, MSE 0.000107.
+Compression ratio: 2.6x (fp16 weights), 1.3x (fp32).
+
+FINDINGS
+--------
+1. Hyperintense region in the mid left portion of the image, covering 9.06% of the imaged tissue (mean normalized intensity 0.989).
+
+IMPRESSION
+----------
+Automated analysis flagged 1 finding(s) for review.
+
+DISCLAIMER
+----------
+This is an automatically generated preliminary report produced by a research prototype. It is a decision-support aid only and must be verified by a qualified medical professional. It is not a diagnosis.
